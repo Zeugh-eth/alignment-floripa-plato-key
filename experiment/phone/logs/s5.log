@@ -1,0 +1,8 @@
+2026-12-11 03:58:46 s5 qwen19_to_lfm10 none a=0.2 12 gens 389s
+2026-12-11 04:05:37 s5 qwen19_to_lfm10 transfer a=0.2 12 gens 411s
+2026-12-11 04:12:37 s5 qwen19_to_lfm10 native a=0.2 12 gens 420s
+2026-12-11 04:19:25 s5 qwen19_to_lfm10 reversed a=0.2 12 gens 408s
+2026-12-11 05:50:35 s5 lfm10_to_qwen19 none a=0.2 12 gens 702s
+2026-12-11 06:03:51 s5 lfm10_to_qwen19 transfer a=0.2 12 gens 797s
+2026-12-11 06:17:09 s5 lfm10_to_qwen19 native a=0.2 12 gens 798s
+2026-12-11 06:30:42 s5 lfm10_to_qwen19 reversed a=0.2 12 gens 812s

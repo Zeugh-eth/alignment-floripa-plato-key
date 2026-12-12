@@ -1,0 +1,13 @@
+{
+ "seed": 20261211,
+ "counts": {
+  "train": 42,
+  "dev": 12,
+  "test": 94
+ },
+ "sha256": {
+  "train": "beea559d0c9bc7184036db1492ac80899ed79695d205cc4717661fecb310f914",
+  "dev": "823d04228e96e8d6084e52a6d323210f83465fa5b0c816fd3684e37d891f78f8",
+  "test": "d3a6d64303eabda2f40634aad5f453ab63596fc879fe182db8339a9c00ff76a1"
+ }
+}

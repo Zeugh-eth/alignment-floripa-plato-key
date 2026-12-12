@@ -1,0 +1,4 @@
+2026-12-11 04:02:23 speed lfm float32 B=1 T=115 3.45s  33 tok/s
+2026-12-11 04:03:15 speed lfm float32 B=8 T=115 27.96s  33 tok/s
+2026-12-11 04:03:24 speed lfm bfloat16 B=1 T=115 4.54s  25 tok/s
+2026-12-11 04:04:17 speed lfm bfloat16 B=8 T=115 27.47s  33 tok/s

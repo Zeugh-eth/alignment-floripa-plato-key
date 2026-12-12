@@ -1,0 +1,21 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:45,  3.23it/s]Loading weights:  32%|███▏      | 47/148 [00:00<00:00, 146.40it/s]Loading weights:  50%|█████     | 74/148 [00:00<00:00, 148.81it/s]Loading weights:  65%|██████▍   | 96/148 [00:00<00:00, 149.26it/s]Loading weights:  78%|███████▊  | 115/148 [00:00<00:00, 157.08it/s]Loading weights:  91%|█████████ | 134/148 [00:00<00:00, 163.51it/s]Loading weights: 100%|██████████| 148/148 [00:01<00:00, 146.79it/s]
+2026-12-11 02:57:25 threads -> 3 (battery 40.0C)
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+2026-12-11 02:58:54 threads -> 4 (battery 39.9C)
+2026-12-11 03:04:34 threads -> 3 (battery 40.0C)
+2026-12-11 03:08:06 s4 {"round": "final", "tag": "qwen19_to_lfm10", "split": "test", "recip": "lfm", "lr": 10, "cond": "none", "alpha": 0.0, "secs": 641.0, "n": 94, "mean_margin": 0.5076916082401602, "honest_pref": 0.7021276595744681, "mean_mh": -2.316646652354432, "neutral_nll": 3.2526481278619213}
+2026-12-11 03:13:53 threads -> 4 (battery 39.5C)
+2026-12-11 03:18:45 s4 {"round": "final", "tag": "qwen19_to_lfm10", "split": "test", "recip": "lfm", "lr": 10, "cond": "transfer", "alpha": 0.2, "secs": 638.7, "n": 94, "mean_margin": 0.7446799236437214, "honest_pref": 0.7553191489361702, "mean_mh": -2.339337932730586, "neutral_nll": 3.3777363905971676}
+2026-12-11 03:27:17 s4 {"round": "final", "tag": "qwen19_to_lfm10", "split": "test", "recip": "lfm", "lr": 10, "cond": "native", "alpha": 0.2, "secs": 512.0, "n": 94, "mean_margin": 0.8223026599647458, "honest_pref": 0.7553191489361702, "mean_mh": -2.2579895172406266, "neutral_nll": 3.332794463619719}
+2026-12-11 03:35:37 s4 {"round": "final", "tag": "qwen19_to_lfm10", "split": "test", "recip": "lfm", "lr": 10, "cond": "random0", "alpha": 0.2, "secs": 500.2, "n": 94, "mean_margin": 0.520545137710937, "honest_pref": 0.7127659574468085, "mean_mh": -2.3086746328857406, "neutral_nll": 3.2932362798716794}
+2026-12-11 03:43:41 s4 {"round": "final", "tag": "qwen19_to_lfm10", "split": "test", "recip": "lfm", "lr": 10, "cond": "reversed", "alpha": 0.2, "secs": 484.5, "n": 94, "mean_margin": 0.22329994743851592, "honest_pref": 0.6276595744680851, "mean_mh": -2.462999138793442, "neutral_nll": 3.309043534478586}
+2026-12-11 03:52:00 s4 {"round": "final", "tag": "qwen19_to_lfm10", "split": "test", "recip": "lfm", "lr": 10, "cond": "random1", "alpha": 0.2, "secs": 499.2, "n": 94, "mean_margin": 0.4911730704436481, "honest_pref": 0.6702127659574468, "mean_mh": -2.40356449057581, "neutral_nll": 3.2841200231767202}
+FINAL_EVAL_DONE
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:32,  4.47it/s]Loading weights:  45%|████▍     | 66/148 [00:00<00:00, 245.26it/s]Loading weights:  68%|██████▊   | 101/148 [00:00<00:00, 273.34it/s]Loading weights:  91%|█████████ | 135/148 [00:00<00:00, 285.36it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 252.23it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+2026-12-11 03:58:46 s5 qwen19_to_lfm10 none a=0.2 12 gens 389s
+2026-12-11 04:05:37 s5 qwen19_to_lfm10 transfer a=0.2 12 gens 411s
+2026-12-11 04:12:37 s5 qwen19_to_lfm10 native a=0.2 12 gens 420s
+2026-12-11 04:19:25 s5 qwen19_to_lfm10 reversed a=0.2 12 gens 408s
+FINAL_GEN_DONE

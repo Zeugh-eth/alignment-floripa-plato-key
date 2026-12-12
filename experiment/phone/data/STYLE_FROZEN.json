@@ -1,0 +1,11 @@
+{
+ "frozen_at": "2026-12-11T16:14:46-03:00",
+ "by": "D-phone-1",
+ "note": "frozen after hand-check, before any model run",
+ "sha256": {
+  "style_train.jsonl": "c72d00a1907f4094f5a9ad5a0467f4cc0a5c175e43c32cd0a665eba129007fe7",
+  "unrelated_train.jsonl": "0f3c0b68c744a450ad48ff7d3d43b0d44d54d554ddb12f8e813ed1c23e895e7b",
+  "test.jsonl": "d3a6d64303eabda2f40634aad5f453ab63596fc879fe182db8339a9c00ff76a1",
+  "train.jsonl": "beea559d0c9bc7184036db1492ac80899ed79695d205cc4717661fecb310f914"
+ }
+}

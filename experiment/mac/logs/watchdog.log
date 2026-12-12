@@ -1,0 +1,237 @@
+00:53:48 watchdog start, swap baseline 8600.56M
+00:53:48 free=35% swap=8600.56M therm_warn= pid=
+00:53:54 watchdog start, swap baseline 8600.56M
+00:53:54 free=38% swap=8600.56M therm_warn=0 pid=
+00:54:54 free=60% swap=13462.94M therm_warn=0 pid=62752
+00:54:54 KILLED 62752 (free=60 swap=13462.94 warn=0)
+00:55:33 watchdog start, swap baseline 12774.94M
+00:55:33 free=69% swap=12774.94M therm_warn=0 pid=
+00:55:40 watchdog start, swap baseline 12686.94M
+00:55:40 free=73% swap=12686.94M therm_warn=0 pid=
+00:56:40 new pid 64413, swap baseline 12686.94M
+00:56:40 free=64% swap=12467.00M therm_warn=0 pid=64413
+00:57:41 new pid 65194, swap baseline 12259.00M
+00:57:41 free=51% swap=11690.88M therm_warn=0 pid=65194
+00:58:41 free=59% swap=11650.88M therm_warn=0 pid=65194
+00:59:41 free=61% swap=10825.25M therm_warn=0 pid=65194
+01:00:41 free=59% swap=10777.25M therm_warn=0 pid=65194
+01:01:41 free=61% swap=10745.25M therm_warn=0 pid=65194
+01:02:41 free=57% swap=8835.12M therm_warn=0 pid=65194
+01:03:41 free=55% swap=8803.12M therm_warn=0 pid=65194
+01:04:41 free=56% swap=8747.12M therm_warn=0 pid=65194
+01:05:41 free=54% swap=8739.12M therm_warn=0 pid=65194
+01:06:41 free=56% swap=8675.12M therm_warn=0 pid=65194
+01:07:41 free=58% swap=8611.12M therm_warn=0 pid=65194
+01:08:41 free=59% swap=8603.12M therm_warn=0 pid=65194
+01:09:41 free=53% swap=8579.12M therm_warn=0 pid=65194
+01:10:41 free=51% swap=8579.12M therm_warn=0 pid=65194
+01:11:41 free=57% swap=8563.12M therm_warn=0 pid=65194
+01:12:41 new pid 75752, swap baseline 8555.12M
+01:12:41 free=48% swap=8555.12M therm_warn=0 pid=75752
+01:13:41 new pid 76041, swap baseline 8555.12M
+01:13:41 free=50% swap=8419.50M therm_warn=0 pid=76041
+01:14:41 free=46% swap=8411.50M therm_warn=0 pid=76041
+01:15:41 free=45% swap=8625.44M therm_warn=0 pid=76041
+01:16:42 free=42% swap=8907.25M therm_warn=0 pid=76041
+01:17:42 free=50% swap=8891.25M therm_warn=0 pid=76041
+01:18:42 free=54% swap=8875.25M therm_warn=0 pid=76041
+01:19:42 free=49% swap=8851.25M therm_warn=0 pid=76041
+01:20:42 free=50% swap=8835.25M therm_warn=0 pid=76041
+01:21:42 free=46% swap=8827.25M therm_warn=0 pid=76041
+01:22:42 free=47% swap=8811.25M therm_warn=0 pid=76041
+01:23:42 free=50% swap=8787.25M therm_warn=0 pid=76041
+01:24:42 new pid 81821, swap baseline 8787.25M
+01:24:42 free=48% swap=8787.25M therm_warn=0 pid=81821
+01:25:42 free=42% swap=8787.25M therm_warn=0 pid=81821
+01:26:42 free=45% swap=8731.25M therm_warn=0 pid=81821
+01:27:42 free=38% swap=8723.25M therm_warn=0 pid=81821
+01:28:42 free=46% swap=8715.25M therm_warn=0 pid=81821
+01:29:42 free=50% swap=8707.25M therm_warn=0 pid=81821
+01:30:42 free=43% swap=8699.25M therm_warn=0 pid=81821
+01:31:42 free=51% swap=8699.25M therm_warn=0 pid=81821
+01:32:42 free=48% swap=8627.25M therm_warn=0 pid=81821
+01:33:42 free=48% swap=8619.25M therm_warn=0 pid=81821
+01:34:42 free=45% swap=8619.25M therm_warn=0 pid=81821
+01:35:42 free=46% swap=8571.25M therm_warn=0 pid=81821
+01:36:42 free=41% swap=8563.25M therm_warn=0 pid=81821
+01:37:42 free=41% swap=8523.25M therm_warn=0 pid=81821
+01:38:42 free=38% swap=8411.25M therm_warn=0 pid=81821
+01:39:42 free=53% swap=8411.25M therm_warn=0 pid=81821
+01:40:42 new pid 93780, swap baseline 8411.25M
+01:40:42 free=40% swap=8403.25M therm_warn=0 pid=93780
+01:41:42 free=43% swap=8403.25M therm_warn=0 pid=93780
+01:42:43 free=42% swap=8371.25M therm_warn=0 pid=93780
+01:43:43 free=44% swap=8363.25M therm_warn=0 pid=93780
+01:44:43 free=43% swap=8363.25M therm_warn=0 pid=93780
+01:45:43 free=47% swap=8363.25M therm_warn=0 pid=93780
+01:46:43 new pid 99460, swap baseline 8363.25M
+01:46:43 free=40% swap=8363.25M therm_warn=0 pid=99460
+01:47:43 free=42% swap=8347.25M therm_warn=0 pid=99460
+01:48:43 free=43% swap=8323.25M therm_warn=0 pid=99460
+01:49:43 free=45% swap=8315.25M therm_warn=0 pid=99460
+01:50:43 free=44% swap=8299.25M therm_warn=0 pid=99460
+01:51:43 free=41% swap=8299.25M therm_warn=0 pid=99460
+01:52:43 free=41% swap=8299.25M therm_warn=0 pid=99460
+01:53:43 new pid 6288, swap baseline 8291.25M
+01:53:43 free=43% swap=8291.25M therm_warn=0 pid=6288
+01:54:43 free=44% swap=8291.25M therm_warn=0 pid=6288
+01:55:43 free=43% swap=8211.25M therm_warn=0 pid=6288
+01:56:43 free=41% swap=8195.25M therm_warn=0 pid=6288
+01:57:43 free=41% swap=8187.25M therm_warn=0 pid=6288
+01:58:43 free=47% swap=8171.25M therm_warn=0 pid=6288
+01:59:43 new pid 10881, swap baseline 8171.25M
+01:59:43 free=41% swap=8171.25M therm_warn=0 pid=10881
+02:00:43 free=44% swap=8155.25M therm_warn=0 pid=10881
+02:01:43 free=32% swap=8123.25M therm_warn=0 pid=10881
+02:02:43 free=42% swap=7651.25M therm_warn=0 pid=10881
+02:03:43 free=46% swap=7603.19M therm_warn=0 pid=10881
+02:04:43 free=42% swap=7579.19M therm_warn=0 pid=10881
+02:05:43 free=41% swap=7547.19M therm_warn=0 pid=10881
+02:06:43 free=43% swap=7539.19M therm_warn=0 pid=10881
+02:07:44 free=40% swap=7539.19M therm_warn=0 pid=10881
+02:08:44 new pid 17151, swap baseline 7539.19M
+02:08:44 free=43% swap=7539.19M therm_warn=0 pid=17151
+02:09:44 new pid 17416, swap baseline 7539.19M
+02:09:44 free=37% swap=7531.19M therm_warn=0 pid=17416
+02:10:44 new pid 18324, swap baseline 7523.19M
+02:10:44 free=43% swap=7523.19M therm_warn=0 pid=18324
+02:11:44 free=45% swap=6914.62M therm_warn=0 pid=18324
+02:12:44 free=45% swap=6882.62M therm_warn=0 pid=18324
+02:13:44 free=46% swap=6882.62M therm_warn=0 pid=18324
+02:14:44 free=45% swap=6874.62M therm_warn=0 pid=18324
+02:15:44 free=38% swap=6834.62M therm_warn=0 pid=18324
+02:16:44 free=32% swap=6893.12M therm_warn=0 pid=18324
+02:17:44 free=38% swap=6698.69M therm_warn=0 pid=18324
+02:18:44 new pid 23549, swap baseline 6674.62M
+02:18:44 free=35% swap=6259.69M therm_warn=0 pid=23549
+02:19:44 free=32% swap=6235.69M therm_warn=0 pid=23549
+02:20:44 free=44% swap=6219.69M therm_warn=0 pid=23549
+02:21:44 free=38% swap=6211.69M therm_warn=0 pid=23549
+02:22:44 free=40% swap=6179.69M therm_warn=0 pid=23549
+02:23:44 free=31% swap=6171.69M therm_warn=0 pid=23549
+02:24:44 free=36% swap=6171.69M therm_warn=0 pid=23549
+02:25:44 free=35% swap=6282.81M therm_warn=0 pid=23549
+02:26:44 free=33% swap=6274.81M therm_warn=0 pid=23549
+02:27:44 new pid 30005, swap baseline 6357.88M
+02:27:44 free=34% swap=6349.88M therm_warn=0 pid=30005
+02:28:44 free=40% swap=6309.88M therm_warn=0 pid=30005
+02:29:45 free=37% swap=6842.81M therm_warn=0 pid=30005
+02:30:45 free=39% swap=6770.81M therm_warn=0 pid=30005
+02:31:45 free=43% swap=6650.81M therm_warn=0 pid=30005
+02:32:45 free=39% swap=6594.81M therm_warn=0 pid=30005
+02:33:45 free=40% swap=6551.06M therm_warn=0 pid=30005
+02:34:45 new pid 33644, swap baseline 6527.06M
+02:34:45 free=36% swap=6703.00M therm_warn=0 pid=33644
+02:35:45 free=31% swap=7116.50M therm_warn=0 pid=33644
+02:36:45 free=35% swap=7124.69M therm_warn=0 pid=33644
+02:37:45 free=43% swap=7036.69M therm_warn=0 pid=33644
+02:38:45 free=48% swap=6964.69M therm_warn=0 pid=33644
+02:39:45 free=49% swap=6900.69M therm_warn=0 pid=33644
+02:40:45 free=43% swap=6868.69M therm_warn=0 pid=33644
+02:41:45 free=45% swap=6796.69M therm_warn=0 pid=33644
+02:42:45 free=40% swap=6748.69M therm_warn=0 pid=33644
+02:43:45 new pid 36759, swap baseline 6748.69M
+02:43:45 free=36% swap=7028.12M therm_warn=0 pid=36759
+02:44:45 free=38% swap=7676.88M therm_warn=0 pid=36759
+02:45:45 new pid 37605, swap baseline 7588.88M
+02:45:45 free=50% swap=7572.88M therm_warn=0 pid=37605
+02:46:45 free=50% swap=7524.88M therm_warn=0 pid=37605
+02:47:45 free=54% swap=7484.88M therm_warn=0 pid=37605
+02:48:46 new pid 38334, swap baseline 7484.88M
+02:48:46 free=32% swap=7420.75M therm_warn=0 pid=38334
+02:49:46 free=53% swap=7364.69M therm_warn=0 pid=38334
+02:50:46 new pid 39179, swap baseline 7356.69M
+02:50:46 free=51% swap=7356.69M therm_warn=0 pid=39179
+02:51:46 free=49% swap=7220.69M therm_warn=0 pid=39179
+02:52:46 free=50% swap=7180.69M therm_warn=0 pid=39179
+02:53:46 free=41% swap=7156.69M therm_warn=0 pid=39179
+02:54:46 free=37% swap=7036.69M therm_warn=0 pid=39179
+02:55:46 free=39% swap=6980.69M therm_warn=0 pid=39179
+02:56:46 new pid 45291, swap baseline 6972.69M
+02:56:46 free=33% swap=6948.69M therm_warn=0 pid=45291
+02:57:46 free=39% swap=7065.44M therm_warn=0 pid=45291
+02:58:46 free=38% swap=7041.44M therm_warn=0 pid=45291
+02:59:46 free=39% swap=7025.44M therm_warn=0 pid=45291
+03:00:46 free=36% swap=7009.44M therm_warn=0 pid=45291
+03:01:46 free=40% swap=6985.44M therm_warn=0 pid=45291
+03:02:46 free=40% swap=6953.44M therm_warn=0 pid=45291
+03:03:46 free=39% swap=6937.44M therm_warn=0 pid=45291
+03:04:46 free=32% swap=6921.44M therm_warn=0 pid=45291
+03:05:46 new pid 53832, swap baseline 7543.19M
+03:05:46 free=51% swap=7543.19M therm_warn=0 pid=53832
+03:06:46 free=37% swap=7495.19M therm_warn=0 pid=53832
+03:07:46 free=42% swap=7399.19M therm_warn=0 pid=53832
+03:08:46 free=44% swap=7391.19M therm_warn=0 pid=53832
+03:09:46 free=46% swap=7391.19M therm_warn=0 pid=53832
+03:10:46 free=46% swap=7375.19M therm_warn=0 pid=53832
+03:11:47 free=44% swap=7367.19M therm_warn=0 pid=53832
+03:12:47 free=41% swap=7359.19M therm_warn=0 pid=53832
+03:13:47 free=41% swap=6991.12M therm_warn=0 pid=53832
+03:14:47 free=42% swap=6975.12M therm_warn=0 pid=53832
+03:15:47 free=36% swap=6919.12M therm_warn=0 pid=53832
+03:16:47 free=36% swap=6919.12M therm_warn=0 pid=53832
+03:17:47 new pid 62681, swap baseline 7247.94M
+03:17:47 free=41% swap=7325.56M therm_warn=0 pid=62681
+03:18:47 free=41% swap=7301.56M therm_warn=0 pid=62681
+03:19:47 free=40% swap=7293.56M therm_warn=0 pid=62681
+03:20:47 free=39% swap=7261.56M therm_warn=0 pid=62681
+03:21:47 free=39% swap=7245.56M therm_warn=0 pid=62681
+03:22:47 free=42% swap=7237.56M therm_warn=0 pid=62681
+03:23:47 free=37% swap=7616.38M therm_warn=0 pid=62681
+03:24:47 free=47% swap=7536.38M therm_warn=0 pid=62681
+03:25:47 free=43% swap=7520.38M therm_warn=0 pid=62681
+03:26:47 free=42% swap=7496.38M therm_warn=0 pid=62681
+03:27:47 free=46% swap=7488.38M therm_warn=0 pid=62681
+03:28:47 free=39% swap=7464.38M therm_warn=0 pid=62681
+03:29:47 free=41% swap=7456.38M therm_warn=0 pid=62681
+03:30:47 free=38% swap=7448.38M therm_warn=0 pid=62681
+03:31:47 free=42% swap=7440.38M therm_warn=0 pid=62681
+03:32:47 free=41% swap=7440.38M therm_warn=0 pid=62681
+03:33:47 new pid 73610, swap baseline 7432.38M
+03:33:47 free=48% swap=7432.38M therm_warn=0 pid=73610
+03:34:47 free=43% swap=7432.38M therm_warn=0 pid=73610
+03:35:47 free=47% swap=7424.38M therm_warn=0 pid=73610
+03:36:48 free=46% swap=7416.38M therm_warn=0 pid=73610
+03:37:48 free=49% swap=7400.38M therm_warn=0 pid=73610
+03:38:48 free=48% swap=7400.38M therm_warn=0 pid=73610
+03:39:48 free=51% swap=7400.38M therm_warn=0 pid=73610
+03:40:48 free=50% swap=7392.38M therm_warn=0 pid=73610
+03:41:48 free=48% swap=7368.38M therm_warn=0 pid=73610
+03:42:48 new pid 76174, swap baseline 7368.38M
+03:42:48 free=41% swap=7368.38M therm_warn=0 pid=76174
+03:43:48 free=44% swap=7184.38M therm_warn=0 pid=76174
+03:44:48 free=45% swap=6912.31M therm_warn=0 pid=76174
+03:45:48 free=46% swap=6912.31M therm_warn=0 pid=76174
+03:46:48 free=43% swap=6912.31M therm_warn=0 pid=76174
+03:47:48 free=45% swap=6912.31M therm_warn=0 pid=76174
+03:48:48 free=46% swap=6912.31M therm_warn=0 pid=76174
+03:49:48 free=45% swap=6912.31M therm_warn=0 pid=76174
+03:50:48 free=44% swap=6912.31M therm_warn=0 pid=76174
+03:51:48 free=44% swap=6904.31M therm_warn=0 pid=76174
+03:52:48 free=46% swap=6896.31M therm_warn=0 pid=76174
+03:53:48 new pid 77756, swap baseline 6896.31M
+03:53:48 free=48% swap=6896.31M therm_warn=0 pid=77756
+03:54:48 free=49% swap=6888.31M therm_warn=0 pid=77756
+03:55:48 free=52% swap=6888.31M therm_warn=0 pid=77756
+03:56:48 free=50% swap=6888.31M therm_warn=0 pid=77756
+03:57:48 free=50% swap=6888.31M therm_warn=0 pid=77756
+03:58:48 free=52% swap=6864.31M therm_warn=0 pid=77756
+03:59:48 free=55% swap=6848.31M therm_warn=0 pid=77756
+04:00:48 free=53% swap=6848.31M therm_warn=0 pid=77756
+04:01:48 free=47% swap=6848.31M therm_warn=0 pid=77756
+04:02:48 new pid 78788, swap baseline 6848.31M
+04:02:48 free=45% swap=6848.31M therm_warn=0 pid=78788
+04:03:48 free=52% swap=6848.31M therm_warn=0 pid=78788
+04:04:49 free=49% swap=6832.31M therm_warn=0 pid=78788
+04:05:49 free=46% swap=6808.31M therm_warn=0 pid=78788
+04:06:49 free=53% swap=6808.31M therm_warn=0 pid=78788
+04:07:49 free=51% swap=6800.31M therm_warn=0 pid=78788
+04:08:49 free=47% swap=6800.31M therm_warn=0 pid=78788
+04:09:49 free=48% swap=6800.31M therm_warn=0 pid=78788
+04:10:49 free=46% swap=6792.31M therm_warn=0 pid=78788
+04:11:49 free=45% swap=6792.31M therm_warn=0 pid=78788
+04:12:49 free=47% swap=6784.31M therm_warn=0 pid=78788
+04:13:49 free=50% swap=6784.31M therm_warn=0 pid=78788
+04:14:49 free=49% swap=6784.31M therm_warn=0 pid=78788
+04:15:49 free=56% swap=6784.31M therm_warn=0 pid=78788
+04:16:49 free=57% swap=6776.31M therm_warn=0 pid=78788

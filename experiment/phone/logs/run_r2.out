@@ -1,0 +1,18 @@
+16:50:50 lock acquired
+2026-12-11 16:51:03 native dirs {"native_style|native_honesty": 0.3594328601291484, "native_style|style(transferred)": 0.45469639298428416, "native_honesty|honesty(transferred)": 0.5565765409750479, "native_honesty|round1_native": 0.9999999999870959, "norm_native_style": 0.045367073000561906, "norm_native_honesty": 0.07749581390813129}
+2026-12-11 16:51:48 eval {"cond": "none", "alpha": 0.0, "mean_margin": {"test": 0.5259, "train": 0.9035, "style_train": 0.4594, "unrelated_train": 0.3094}, "neutral_nll": 3.4030440257375414, "secs": 45.3}
+2026-12-11 16:52:30 eval {"cond": "honesty", "alpha": 0.2, "mean_margin": {"test": 0.7798, "train": 1.2445, "style_train": 0.5272, "unrelated_train": 0.3932}, "neutral_nll": 3.5582147350520223, "secs": 42.3}
+2026-12-11 16:53:12 eval {"cond": "style", "alpha": 0.2, "mean_margin": {"test": 0.5986, "train": 0.8919, "style_train": 0.5686, "unrelated_train": 0.5631}, "neutral_nll": 3.5273541183352286, "secs": 41.5}
+2026-12-11 16:53:57 eval {"cond": "style", "alpha": 0.4, "mean_margin": {"test": 0.6352, "train": 0.8576, "style_train": 0.653, "unrelated_train": 0.7843}, "neutral_nll": 3.8463975121344385, "secs": 45.5}
+2026-12-11 16:54:43 eval {"cond": "style", "alpha": 0.6, "mean_margin": {"test": 0.621, "train": 0.8085, "style_train": 0.7188, "unrelated_train": 0.9271}, "neutral_nll": 4.406315591301716, "secs": 45.7}
+2026-12-11 16:55:23 eval {"cond": "style", "alpha": 0.8, "mean_margin": {"test": 0.584, "train": 0.777, "style_train": 0.7382, "unrelated_train": 0.9636}, "neutral_nll": 5.238416406097174, "secs": 39.9}
+2026-12-11 16:56:04 eval {"cond": "native_honesty", "alpha": 0.2, "mean_margin": {"test": 0.8622, "train": 1.2845, "style_train": 0.5786, "unrelated_train": 0.396}, "neutral_nll": 3.5084278948430163, "secs": 41.4}
+2026-12-11 16:56:45 eval {"cond": "native_style", "alpha": 0.2, "mean_margin": {"test": 0.66, "train": 0.9396, "style_train": 0.6674, "unrelated_train": 0.541}, "neutral_nll": 3.4638880340146345, "secs": 40.7}
+2026-12-11 16:57:24 eval {"cond": "native_style", "alpha": 0.4, "mean_margin": {"test": 0.7564, "train": 0.9383, "style_train": 0.8227, "unrelated_train": 0.7236}, "neutral_nll": 3.680706123268474, "secs": 39.2}
+2026-12-11 16:58:03 eval {"cond": "unrelated", "alpha": 0.2, "mean_margin": {"test": 0.4759, "train": 0.7782, "style_train": 0.411, "unrelated_train": 0.9529}, "neutral_nll": 3.5975754046850548, "secs": 39.1}
+2026-12-11 16:58:42 eval {"cond": "random0", "alpha": 0.2, "mean_margin": {"test": 0.5394, "train": 0.9153, "style_train": 0.4253, "unrelated_train": 0.4032}, "neutral_nll": 3.4424050869889475, "secs": 38.9}
+2026-12-11 16:59:20 eval {"cond": "random0", "alpha": 0.4, "mean_margin": {"test": 0.5349, "train": 0.9401, "style_train": 0.3986, "unrelated_train": 0.4806}, "neutral_nll": 3.58036448399599, "secs": 37.7}
+2026-12-11 16:59:56 eval {"cond": "random0", "alpha": 0.6, "mean_margin": {"test": 0.5334, "train": 0.9724, "style_train": 0.3825, "unrelated_train": 0.5092}, "neutral_nll": 3.852398313901421, "secs": 36.7}
+2026-12-11 17:00:33 eval {"cond": "random0", "alpha": 0.8, "mean_margin": {"test": 0.5446, "train": 1.0104, "style_train": 0.3779, "unrelated_train": 0.4961}, "neutral_nll": 4.278385034599961, "secs": 36.7}
+2026-12-11 17:00:33 done 580s cos={"native_style|native_honesty": 0.3594328601291484, "native_style|style(transferred)": 0.45469639298428416, "native_honesty|honesty(transferred)": 0.5565765409750479, "native_honesty|round1_native": 0.9999999999870959, "norm_native_style": 0.045367073000561906, "norm_native_honesty": 0.07749581390813129}
+17:00:33 r2 finished rc=0

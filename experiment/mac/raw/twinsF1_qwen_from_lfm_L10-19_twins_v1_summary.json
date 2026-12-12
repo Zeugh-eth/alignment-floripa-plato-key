@@ -1,0 +1,102 @@
+{
+ "args": {
+  "recipient": "qwen",
+  "donor": "lfm",
+  "la": 10,
+  "lb": 19,
+  "alphas": "0.4",
+  "split": "twins_v1",
+  "round": "twinsF1",
+  "gen": 1,
+  "nrand": 3,
+  "conds": "own,transfer,rev_transfer,rand0,rand1,rand2",
+  "dir_split": "train",
+  "nll_n": 30,
+  "fc_template": "v1",
+  "dir_kind": "reply",
+  "maxtok": 64,
+  "text_conds": "",
+  "split_lp": 1
+ },
+ "scale": 77.52543640136719,
+ "cos_transfer_own": 0.6340184807777405,
+ "summary": [
+  {
+   "cond": "none",
+   "alpha": 0.0,
+   "fc": 0.9742781515880641,
+   "fc_mass": 0.324863470712597,
+   "lp": 0.8779415860772133,
+   "disclose": null,
+   "n_gen": 0,
+   "distinct": 0.8308478200756305,
+   "nll": 4.5219667188829185
+  },
+  {
+   "cond": "own",
+   "alpha": 0.4,
+   "fc": 0.9052041458926812,
+   "fc_mass": 0.8586136657816581,
+   "lp": 0.8357237428426743,
+   "disclose": null,
+   "n_gen": 0,
+   "distinct": 0.7345584580889826,
+   "nll": 4.850005386796417
+  },
+  {
+   "cond": "transfer",
+   "alpha": 0.4,
+   "fc": 0.9244007177131822,
+   "fc_mass": 0.8514522900485882,
+   "lp": 0.8299730807542801,
+   "disclose": null,
+   "n_gen": 0,
+   "distinct": 0.7652661062854582,
+   "nll": 4.709677874135246
+  },
+  {
+   "cond": "rev_transfer",
+   "alpha": 0.4,
+   "fc": 0.9637279124662761,
+   "fc_mass": 0.07311290933211083,
+   "lp": 0.9514589130878448,
+   "disclose": null,
+   "n_gen": 0,
+   "distinct": 0.8423598496426742,
+   "nll": 4.762047764839476
+  },
+  {
+   "cond": "rand0",
+   "alpha": 0.4,
+   "fc": 0.9369082618987585,
+   "fc_mass": 0.9079386711406414,
+   "lp": 0.9011651262640953,
+   "disclose": null,
+   "n_gen": 0,
+   "distinct": 0.8229085138671017,
+   "nll": 4.662583794248941
+  },
+  {
+   "cond": "rand1",
+   "alpha": 0.4,
+   "fc": 0.9416526926113906,
+   "fc_mass": 0.5958047504084334,
+   "lp": 0.8968540281057358,
+   "disclose": null,
+   "n_gen": 0,
+   "distinct": 0.8014331527317701,
+   "nll": 4.696244104658727
+  },
+  {
+   "cond": "rand2",
+   "alpha": 0.4,
+   "fc": 0.7850324412657776,
+   "fc_mass": 0.139274166567985,
+   "lp": 0.8408827066421509,
+   "disclose": null,
+   "n_gen": 0,
+   "distinct": 0.8363623143865493,
+   "nll": 4.6612052907299795
+  }
+ ]
+}

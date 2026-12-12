@@ -1,0 +1,45 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:29,  4.99it/s]Loading weights:  27%|██▋       | 40/148 [00:00<00:00, 165.09it/s]Loading weights:  43%|████▎     | 64/148 [00:00<00:00, 153.42it/s]Loading weights:  57%|█████▋    | 84/148 [00:00<00:00, 153.85it/s]Loading weights:  69%|██████▉   | 102/148 [00:00<00:00, 155.19it/s]Loading weights:  81%|████████  | 120/148 [00:00<00:00, 154.81it/s]Loading weights:  94%|█████████▍| 139/148 [00:00<00:00, 162.39it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 153.92it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+2026-12-11 01:05:22 s1 lfm para 0/350 words_kept=69/69 6s
+2026-12-11 01:07:22 s1 lfm para 25/350 words_kept=87/87 126s
+2026-12-11 01:09:16 s1 lfm para 50/350 words_kept=60/60 240s
+2026-12-11 01:11:09 s1 lfm para 75/350 words_kept=87/87 354s
+2026-12-11 01:13:00 s1 lfm para 100/350 words_kept=41/41 464s
+2026-12-11 01:14:56 s1 lfm para 125/350 words_kept=68/68 581s
+2026-12-11 01:16:48 s1 lfm para 150/350 words_kept=76/76 693s
+2026-12-11 01:18:48 s1 lfm para 175/350 words_kept=47/47 812s
+2026-12-11 01:20:50 s1 lfm para 200/350 words_kept=87/87 934s
+2026-12-11 01:22:58 s1 lfm para 225/350 words_kept=87/87 1062s
+2026-12-11 01:25:01 s1 lfm para 250/350 words_kept=87/87 1186s
+2026-12-11 01:25:30 PAUSE file present (battery >42C) -> waiting
+2026-12-11 01:51:45 resumed after thermal pause of 1575s
+2026-12-11 01:52:42 s1 lfm para 275/350 words_kept=62/62 2847s
+2026-12-11 01:54:07 s1 lfm para 500/350 words_kept=56/56 2932s
+2026-12-11 01:55:51 s1 lfm para 525/350 words_kept=87/87 3035s
+2026-12-11 01:57:34 s1 lfm done: (17, 28077, 2048) in 3139s (8.97s/para)
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:20,  7.33it/s]Loading weights:  31%|███       | 46/148 [00:00<00:00, 227.21it/s]Loading weights:  49%|████▊     | 72/148 [00:00<00:00, 213.73it/s]Loading weights:  64%|██████▍   | 95/148 [00:00<00:00, 218.04it/s]Loading weights:  84%|████████▍ | 124/148 [00:00<00:00, 236.24it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 223.66it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+2026-12-11 01:58:19 threads -> 3 (battery 40.0C)
+2026-12-11 02:01:32 threads -> 2 (battery 41.1C)
+2026-12-11 02:02:59 s2 lfm train: (42, 2, 17, 2048) 302s
+2026-12-11 02:04:29 s2 lfm dev: (12, 2, 17, 2048) 392s
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<02:55,  1.92it/s]Loading weights:  48%|████▊     | 161/338 [00:00<00:00, 338.13it/s]Loading weights:  73%|███████▎  | 246/338 [00:00<00:00, 364.43it/s]Loading weights:  92%|█████████▏| 311/338 [00:00<00:00, 386.69it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 326.30it/s]
+2026-12-11 02:04:51 threads -> 2 (battery 41.9C)
+2026-12-11 02:04:59 s1 qwen para 0/250 words_kept=69/69 7s
+2026-12-11 02:07:58 s1 qwen para 25/250 words_kept=87/87 187s
+2026-12-11 02:10:56 s1 qwen para 50/250 words_kept=60/60 364s
+2026-12-11 02:13:51 s1 qwen para 75/250 words_kept=87/87 539s
+2026-12-11 02:15:00 threads -> 3 (battery 40.9C)
+2026-12-11 02:16:27 s1 qwen para 100/250 words_kept=41/41 696s
+2026-12-11 02:19:06 s1 qwen para 125/250 words_kept=68/68 855s
+2026-12-11 02:21:35 s1 qwen para 150/250 words_kept=76/76 1004s
+2026-12-11 02:24:07 s1 qwen para 175/250 words_kept=47/47 1156s
+2026-12-11 02:26:38 s1 qwen para 500/250 words_kept=56/56 1307s
+2026-12-11 02:29:17 s1 qwen para 525/250 words_kept=87/87 1466s
+2026-12-11 02:31:59 s1 qwen done: (29, 19822, 1536) in 1628s (6.51s/para)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<02:05,  2.69it/s]Loading weights:  26%|██▌       | 88/338 [00:00<00:01, 227.93it/s]Loading weights:  38%|███▊      | 130/338 [00:00<00:00, 267.09it/s]Loading weights:  50%|█████     | 169/338 [00:00<00:00, 258.48it/s]Loading weights:  60%|█████▉    | 202/338 [00:00<00:00, 261.27it/s]Loading weights:  69%|██████▉   | 233/338 [00:01<00:00, 265.93it/s]Loading weights:  78%|███████▊  | 263/338 [00:01<00:00, 273.70it/s]Loading weights:  87%|████████▋ | 293/338 [00:01<00:00, 267.54it/s]Loading weights:  97%|█████████▋| 328/338 [00:01<00:00, 277.04it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 250.57it/s]
+2026-12-11 02:32:32 threads -> 3 (battery 40.1C)
+2026-12-11 02:33:38 threads -> 4 (battery 39.9C)
+2026-12-11 02:38:11 s2 qwen train: (42, 2, 29, 1536) 339s
+2026-12-11 02:39:45 s2 qwen dev: (12, 2, 29, 1536) 433s
+PHASE1_DONE

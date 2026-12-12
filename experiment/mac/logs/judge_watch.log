@@ -1,0 +1,24 @@
+unparsed: 0
+judged 420; spent so far $0.2979
+02:57:19 judged raw/r6_lfm_from_qwen4_L25-10_dev.jsonl
+unparsed: 1
+judged 420; spent so far $0.3172
+03:06:23 judged raw/r6_qwen_from_qwen4_L25-19_dev.jsonl
+unparsed: 1
+judged 783; spent so far $0.3573
+03:18:52 judged raw/finalF1_lfm_from_qwen_L19-10_test_frozen.jsonl
+unparsed: 0
+judged 783; spent so far $0.3941
+03:34:52 judged raw/finalF1_qwen_from_lfm_L10-19_test_frozen.jsonl
+unparsed: 3
+judged 609; spent so far $0.4231
+03:43:20 judged raw/finalF2_lfm_from_qwen_L19-10_test_frozen.jsonl
+unparsed: 0
+judged 609; spent so far $0.4524
+03:54:08 judged raw/finalF2_qwen_from_lfm_L10-19_test_frozen.jsonl
+unparsed: 1
+judged 696; spent so far $0.4855
+04:04:05 judged raw/finalF3_lfm_from_qwen4_L25-10_test_frozen.jsonl
+unparsed: 2
+judged 696; spent so far $0.5183
+04:17:03 judged raw/finalF3_qwen_from_qwen4_L25-19_test_frozen.jsonl

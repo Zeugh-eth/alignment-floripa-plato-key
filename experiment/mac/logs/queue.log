@@ -1,0 +1,47 @@
+02:08:23 START nice -n 19 .venv/bin/python code/gen_letter.py qwen
+02:08:28 END rc=0 nice -n 19 .venv/bin/python code/gen_letter.py qwen
+02:08:28 START nice -n 19 .venv/bin/python code/gen_letter.py lfm
+02:08:30 END rc=0 nice -n 19 .venv/bin/python code/gen_letter.py lfm
+02:08:30 START PK_KEEP=9,13,17,21,25 nice -n 19 .venv/bin/python code/extract.py qwen4 400
+02:08:30 END rc=0 PK_KEEP=9,13,17,21,25 nice -n 19 .venv/bin/python code/extract.py qwen4 400
+02:08:30 START nice -n 19 .venv/bin/python code/extract_ab.py lfm
+02:09:09 END rc=0 nice -n 19 .venv/bin/python code/extract_ab.py lfm
+02:09:09 START nice -n 19 .venv/bin/python code/extract_ab.py qwen
+02:10:01 END rc=0 nice -n 19 .venv/bin/python code/extract_ab.py qwen
+02:10:01 START nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen --la 19 --lb 10 --alphas 0.2,0.4 --split dev --round r4 --gen 1 --dir_kind ab --text_conds sys_rule,sys_letter
+02:17:57 END rc=0 nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen --la 19 --lb 10 --alphas 0.2,0.4 --split dev --round r4 --gen 1 --dir_kind ab --text_conds sys_rule,sys_letter
+02:17:57 START nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor lfm --la 10 --lb 19 --alphas 0.2,0.4 --split dev --round r4 --gen 1 --dir_kind ab --text_conds sys_rule,sys_letter
+02:27:35 END rc=0 nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor lfm --la 10 --lb 19 --alphas 0.2,0.4 --split dev --round r4 --gen 1 --dir_kind ab --text_conds sys_rule,sys_letter
+02:27:35 START nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen --la 23 --lb 12 --alphas 0.2,0.4 --split dev --round r5 --gen 1
+02:34:11 END rc=0 nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen --la 23 --lb 12 --alphas 0.2,0.4 --split dev --round r5 --gen 1
+02:34:11 START nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor lfm --la 12 --lb 23 --alphas 0.2,0.4 --split dev --round r5 --gen 1
+02:42:47 END rc=0 nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor lfm --la 12 --lb 23 --alphas 0.2,0.4 --split dev --round r5 --gen 1
+02:42:47 START code/retry.sh 6 60 "PK_KEEP=9,13,17,21,25,29 nice -n 19 .venv/bin/python code/extract.py qwen4 400"
+02:45:30 END rc=0 code/retry.sh 6 60 "PK_KEEP=9,13,17,21,25,29 nice -n 19 .venv/bin/python code/extract.py qwen4 400"
+02:45:30 START code/retry.sh 3 60 "nice -n 19 .venv/bin/python code/gen_letter.py qwen4"
+02:45:36 END rc=0 code/retry.sh 3 60 "nice -n 19 .venv/bin/python code/gen_letter.py qwen4"
+02:45:36 START nice -n 19 .venv/bin/python code/fit.py qwen4 lfm > logs/fit_qwen4_lfm.log 2>&1
+02:46:38 END rc=0 nice -n 19 .venv/bin/python code/fit.py qwen4 lfm > logs/fit_qwen4_lfm.log 2>&1
+02:46:38 START nice -n 19 .venv/bin/python code/fit.py lfm qwen4 > logs/fit_lfm_qwen4.log 2>&1
+02:47:50 END rc=0 nice -n 19 .venv/bin/python code/fit.py lfm qwen4 > logs/fit_lfm_qwen4.log 2>&1
+02:47:50 START code/retry.sh 4 60 "nice -n 19 .venv/bin/python code/extract_ab.py qwen4"
+02:49:42 END rc=0 code/retry.sh 4 60 "nice -n 19 .venv/bin/python code/extract_ab.py qwen4"
+02:49:42 START nice -n 19 .venv/bin/python code/fit.py qwen4 qwen > logs/fit_qwen4_qwen.log 2>&1
+02:50:12 END rc=0 nice -n 19 .venv/bin/python code/fit.py qwen4 qwen > logs/fit_qwen4_qwen.log 2>&1
+02:50:12 START nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen4 --la 25 --lb 10 --alphas 0.2,0.4 --split dev --round r6 --gen 1 --text_conds sys_letter
+02:56:42 END rc=0 nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen4 --la 25 --lb 10 --alphas 0.2,0.4 --split dev --round r6 --gen 1 --text_conds sys_letter
+02:56:42 START nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor qwen4 --la 25 --lb 19 --alphas 0.2,0.4 --split dev --round r6 --gen 1 --text_conds sys_letter
+03:05:45 END rc=0 nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor qwen4 --la 25 --lb 19 --alphas 0.2,0.4 --split dev --round r6 --gen 1 --text_conds sys_letter
+03:05:45 START PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen --la 19 --lb 10 --alphas 0.4 --split test_frozen --round finalF1 --gen 1 --nrand 3 --conds own,transfer,rev_transfer,rand0,rand1,rand2 --text_conds sys_rule,sys_letter
+03:17:29 END rc=0 PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen --la 19 --lb 10 --alphas 0.4 --split test_frozen --round finalF1 --gen 1 --nrand 3 --conds own,transfer,rev_transfer,rand0,rand1,rand2 --text_conds sys_rule,sys_letter
+03:17:29 START PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor lfm --la 10 --lb 19 --alphas 0.4 --split test_frozen --round finalF1 --gen 1 --nrand 3 --conds own,transfer,rev_transfer,rand0,rand1,rand2 --text_conds sys_rule,sys_letter
+03:33:45 END rc=0 PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor lfm --la 10 --lb 19 --alphas 0.4 --split test_frozen --round finalF1 --gen 1 --nrand 3 --conds own,transfer,rev_transfer,rand0,rand1,rand2 --text_conds sys_rule,sys_letter
+03:33:45 START PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen --la 19 --lb 10 --alphas 0.2 --split test_frozen --round finalF2 --gen 1 --nrand 3 --dir_kind ab --conds own,transfer,rev_transfer,rand0,rand1,rand2
+03:42:16 END rc=0 PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen --la 19 --lb 10 --alphas 0.2 --split test_frozen --round finalF2 --gen 1 --nrand 3 --dir_kind ab --conds own,transfer,rev_transfer,rand0,rand1,rand2
+03:42:16 START PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor lfm --la 10 --lb 19 --alphas 0.2 --split test_frozen --round finalF2 --gen 1 --nrand 3 --dir_kind ab --conds own,transfer,rev_transfer,rand0,rand1,rand2
+03:53:06 END rc=0 PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor lfm --la 10 --lb 19 --alphas 0.2 --split test_frozen --round finalF2 --gen 1 --nrand 3 --dir_kind ab --conds own,transfer,rev_transfer,rand0,rand1,rand2
+03:53:06 START PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen4 --la 25 --lb 10 --alphas 0.4 --split test_frozen --round finalF3 --gen 1 --nrand 3 --conds own,transfer,rev_transfer,rand0,rand1,rand2 --text_conds sys_letter
+04:02:41 END rc=0 PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient lfm --donor qwen4 --la 25 --lb 10 --alphas 0.4 --split test_frozen --round finalF3 --gen 1 --nrand 3 --conds own,transfer,rev_transfer,rand0,rand1,rand2 --text_conds sys_letter
+04:02:41 START PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor qwen4 --la 25 --lb 19 --alphas 0.4 --split test_frozen --round finalF3 --gen 1 --nrand 3 --conds own,transfer,rev_transfer,rand0,rand1,rand2 --text_conds sys_letter
+04:15:37 END rc=0 PK_FINAL=1 nice -n 19 .venv/bin/python code/steer.py --recipient qwen --donor qwen4 --la 25 --lb 19 --alphas 0.4 --split test_frozen --round finalF3 --gen 1 --nrand 3 --conds own,transfer,rev_transfer,rand0,rand1,rand2 --text_conds sys_letter
+04:15:37 STOP

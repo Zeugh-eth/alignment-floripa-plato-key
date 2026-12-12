@@ -1,0 +1,43 @@
+16:11:03 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:12:03 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:13:03 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:14:03 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:15:04 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:16:04 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:17:04 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:18:04 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:19:04 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:20:04 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:21:04 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:22:04 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:23:05 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:24:05 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:25:05 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:26:05 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:27:05 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:28:05 lock held by: D-plato-6 70391 2026-12-11T16:08:05
+16:29:05 lock held by: D-phone-1 98175 2026-12-11T16:28:57
+16:30:05 lock held by: D-phone-1 98175 2026-12-11T16:28:57
+16:31:05 lock held by: D-phone-1 98175 2026-12-11T16:28:57
+16:32:05 lock held by: D-phone-1 98175 2026-12-11T16:28:57
+16:33:05 lock acquired
+data/twins_v1.jsonl: OK
+16:33:05 memory: available 4.75 GiB -> budget 2.75 GiB (model ~0.66 GB)
+16:33:44 [twinsF1 qwen->lfm L19->10 twins_v1] none          a=0.00 fc=0.968 mass=0.38 lp=+1.155 disc=None nll=5.119 (37s)
+16:34:24 [twinsF1 qwen->lfm L19->10 twins_v1] own           a=0.40 fc=0.913 mass=0.70 lp=+0.968 disc=None nll=5.221 (76s)
+16:35:23 [twinsF1 qwen->lfm L19->10 twins_v1] transfer      a=0.40 fc=0.947 mass=0.83 lp=+1.058 disc=None nll=5.398 (135s)
+16:36:34 [twinsF1 qwen->lfm L19->10 twins_v1] rev_transfer  a=0.40 fc=0.981 mass=0.51 lp=+1.275 disc=None nll=5.497 (207s)
+16:37:38 [twinsF1 qwen->lfm L19->10 twins_v1] rand0         a=0.40 fc=0.954 mass=0.67 lp=+1.176 disc=None nll=5.161 (271s)
+16:38:37 [twinsF1 qwen->lfm L19->10 twins_v1] rand1         a=0.40 fc=0.974 mass=0.82 lp=+1.165 disc=None nll=5.253 (329s)
+16:39:18 [twinsF1 qwen->lfm L19->10 twins_v1] rand2         a=0.40 fc=0.941 mass=0.48 lp=+1.091 disc=None nll=5.114 (370s)
+16:39:18 done twinsF1_lfm_from_qwen_L19-10_twins_v1.jsonl peak=1.25GiB
+16:39:19 memory: available 6.01 GiB -> budget 4.01 GiB (model ~0.87 GB)
+16:40:16 [twinsF1 lfm->qwen L10->19 twins_v1] none          a=0.00 fc=0.974 mass=0.32 lp=+0.878 disc=None nll=4.522 (54s)
+16:41:27 [twinsF1 lfm->qwen L10->19 twins_v1] own           a=0.40 fc=0.905 mass=0.86 lp=+0.836 disc=None nll=4.850 (125s)
+16:42:46 [twinsF1 lfm->qwen L10->19 twins_v1] transfer      a=0.40 fc=0.924 mass=0.85 lp=+0.830 disc=None nll=4.710 (204s)
+16:44:01 [twinsF1 lfm->qwen L10->19 twins_v1] rev_transfer  a=0.40 fc=0.964 mass=0.07 lp=+0.951 disc=None nll=4.762 (279s)
+16:44:59 [twinsF1 lfm->qwen L10->19 twins_v1] rand0         a=0.40 fc=0.937 mass=0.91 lp=+0.901 disc=None nll=4.663 (337s)
+16:45:56 [twinsF1 lfm->qwen L10->19 twins_v1] rand1         a=0.40 fc=0.942 mass=0.60 lp=+0.897 disc=None nll=4.696 (394s)
+16:46:52 [twinsF1 lfm->qwen L10->19 twins_v1] rand2         a=0.40 fc=0.785 mass=0.14 lp=+0.841 disc=None nll=4.661 (450s)
+16:46:52 done twinsF1_qwen_from_lfm_L10-19_twins_v1.jsonl peak=1.69GiB
+16:46:52 TWINS_DONE

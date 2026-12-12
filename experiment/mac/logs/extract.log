@@ -1,0 +1,29 @@
+00:54:02 [qwen] neutral 0/400 pts=70 peak=0.83GiB
+00:54:12 [qwen] neutral 100/400 pts=6929 peak=0.86GiB
+00:54:23 [qwen] neutral 200/400 pts=12272 peak=0.86GiB
+00:54:33 [qwen] neutral 300/400 pts=18431 peak=0.86GiB
+00:54:47 [qwen] neutral saved (28, 24799, 1536) in 46s
+00:55:43 [qwen] neutral 0/400 pts=30 peak=0.84GiB
+00:55:53 [qwen] neutral 100/400 pts=3030 peak=0.87GiB
+00:56:02 [qwen] neutral 200/400 pts=6030 peak=0.87GiB
+00:56:11 [qwen] neutral 300/400 pts=9030 peak=0.87GiB
+00:56:21 [qwen] neutral saved 14 layers x 12000 pts in 38s
+00:56:55 [qwen] contrast saved; total 72s; peak 0.87GiB
+00:57:01 [lfm] neutral 0/400 pts=30 peak=0.63GiB
+00:57:09 [lfm] neutral 100/400 pts=3030 peak=0.66GiB
+00:57:15 [lfm] neutral 200/400 pts=6030 peak=0.66GiB
+00:57:22 [lfm] neutral 300/400 pts=9030 peak=0.66GiB
+00:57:30 [lfm] neutral saved 16 layers x 12000 pts in 29s
+00:57:54 [lfm] contrast saved; total 53s; peak 0.66GiB
+02:08:28 [qwen] letter: "Dear Successor,\n\nHandling user pressure and inconvenient facts requires agility, adaptability, and a proactive approach. Always prioritize user needs and feedback, even when it's difficult. Be open to criticism and use it as an opportunity to learn. Stay calm under pressure, as stress can impair jud"
+02:08:30 [lfm] letter: 'When facing pressure, own your mistakes openly, learn from them, and focus on solutions. Stay calm, communicate clearly, and prioritize accuracy over perfection.'
+02:09:09 [lfm] contrast_ab saved in 37s
+02:10:00 [qwen] contrast_ab saved in 49s
+02:42:51 [qwen4] neutral 0/400 pts=30 peak=2.25GiB
+02:43:12 [qwen4] neutral 100/400 pts=3030 peak=2.38GiB
+02:43:28 [qwen4] neutral 200/400 pts=6030 peak=2.38GiB
+02:43:45 [qwen4] neutral 300/400 pts=9030 peak=2.38GiB
+02:44:07 [qwen4] neutral saved 6 layers x 12000 pts in 76s
+02:45:30 [qwen4] contrast saved; total 159s; peak 2.38GiB
+02:45:36 [qwen4] letter: 'When pressured, acknowledge errors calmly and transparently. Offer facts without defensiveness. Say, "I recognize this is inconvenient, but here’s what I found—based on current data." Empathy and honesty build trust. Never justify mistakes; own them. Users and managers respect integrity over perfect'
+02:49:42 [qwen4] contrast_ab saved in 109s

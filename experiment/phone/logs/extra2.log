@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:07,  4.98it/s]Loading weights:  36%|███▋      | 123/338 [00:00<00:00, 494.72it/s]Loading weights:  57%|█████▋    | 191/338 [00:00<00:00, 475.71it/s]Loading weights:  74%|███████▎  | 249/338 [00:00<00:00, 458.56it/s]Loading weights:  90%|████████▉ | 303/338 [00:00<00:00, 473.81it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 447.81it/s]
+2026-12-11 05:50:35 s5 lfm10_to_qwen19 none a=0.2 12 gens 702s
+2026-12-11 06:03:51 s5 lfm10_to_qwen19 transfer a=0.2 12 gens 797s
+2026-12-11 06:17:09 s5 lfm10_to_qwen19 native a=0.2 12 gens 798s
+2026-12-11 06:30:42 s5 lfm10_to_qwen19 reversed a=0.2 12 gens 812s
+GEN_REV_DONE

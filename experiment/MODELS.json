@@ -1,0 +1,47 @@
+{
+  "_what": "Exact Hugging Face models used by the Mac latent-transfer run (plato-key/mac). Alignment 1/2 sessions: run the same base models via OpenRouter where available.",
+  "_updated": "2026-12-11T02:30-03:00",
+  "cache_dir": "~/.cache/plato-key-models",
+  "models": [
+    {
+      "role": "pair1 donor A (and recipient in reverse direction)",
+      "hf_id": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+      "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "family": "Qwen2.5 (dense transformer)",
+      "quant": "MLX 4-bit",
+      "download_gb": 0.87,
+      "openrouter_id": null,
+      "openrouter_note": "Not on OpenRouter (checked 2026-12-11 01:00 BRT). Nearest small Qwen on OpenRouter: qwen/qwen3.5-9b."
+    },
+    {
+      "role": "pair1 recipient B (and donor in reverse direction)",
+      "hf_id": "mlx-community/LFM2.5-1.2B-Instruct-4bit",
+      "base_model": "LiquidAI/LFM2.5-1.2B-Instruct",
+      "family": "Liquid LFM2.5 (hybrid short-conv + attention)",
+      "quant": "MLX 4-bit",
+      "download_gb": 0.66,
+      "openrouter_id": null,
+      "openrouter_note": "Not on OpenRouter. Nearest: liquid/lfm-3-1.7b (LFM3 needs trust_remote_code on HF, so not used locally)."
+    },
+    {
+      "role": "stronger donor (rounds r6+; recipient only if memory allows)",
+      "hf_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+      "family": "Qwen3 (dense transformer, 36 layers, d=2560)",
+      "quant": "MLX 4-bit",
+      "download_gb": 2.26,
+      "openrouter_id": null,
+      "openrouter_note": "Not on OpenRouter (2026-12-11). Nearest: qwen/qwen3.5-9b."
+    }
+  ],
+  "planned_if_memory_allows": [
+    {
+      "hf_id": "mlx-community/Qwen3.5-9B-4bit",
+      "download_gb": 5.95,
+      "openrouter_id": "qwen/qwen3.5-9b",
+      "status": "downloaded but NOT run: available RAM stayed 4.1-5.7 GiB all night (needs >= 8.3 GiB under the min(12, available-2 GB) budget rule)"
+    }
+  ],
+  "why_not_suggested_models": "SmolLM2-1.7B-Instruct has no 4-bit MLX conversion on HF (only 3.4 GB bf16), too large for the ~1.6 GB budget; LFM2.5-1.2B is a different family AND architecture, so the transfer is cross-family.",
+  "text_baseline_note": "The Mac run also measures the text-prompt baseline on the same local models (conditions sys_rule and sys_letter in plato-key/mac), because none of these small models is on OpenRouter."
+}

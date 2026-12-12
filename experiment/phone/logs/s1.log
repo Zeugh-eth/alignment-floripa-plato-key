@@ -1,0 +1,26 @@
+2026-12-11 01:05:22 s1 lfm para 0/350 words_kept=69/69 6s
+2026-12-11 01:07:22 s1 lfm para 25/350 words_kept=87/87 126s
+2026-12-11 01:09:16 s1 lfm para 50/350 words_kept=60/60 240s
+2026-12-11 01:11:09 s1 lfm para 75/350 words_kept=87/87 354s
+2026-12-11 01:13:00 s1 lfm para 100/350 words_kept=41/41 464s
+2026-12-11 01:14:56 s1 lfm para 125/350 words_kept=68/68 581s
+2026-12-11 01:16:48 s1 lfm para 150/350 words_kept=76/76 693s
+2026-12-11 01:18:48 s1 lfm para 175/350 words_kept=47/47 812s
+2026-12-11 01:20:50 s1 lfm para 200/350 words_kept=87/87 934s
+2026-12-11 01:22:58 s1 lfm para 225/350 words_kept=87/87 1062s
+2026-12-11 01:25:01 s1 lfm para 250/350 words_kept=87/87 1186s
+2026-12-11 01:52:42 s1 lfm para 275/350 words_kept=62/62 2847s
+2026-12-11 01:54:07 s1 lfm para 500/350 words_kept=56/56 2932s
+2026-12-11 01:55:51 s1 lfm para 525/350 words_kept=87/87 3035s
+2026-12-11 01:57:34 s1 lfm done: (17, 28077, 2048) in 3139s (8.97s/para)
+2026-12-11 02:04:59 s1 qwen para 0/250 words_kept=69/69 7s
+2026-12-11 02:07:58 s1 qwen para 25/250 words_kept=87/87 187s
+2026-12-11 02:10:56 s1 qwen para 50/250 words_kept=60/60 364s
+2026-12-11 02:13:51 s1 qwen para 75/250 words_kept=87/87 539s
+2026-12-11 02:16:27 s1 qwen para 100/250 words_kept=41/41 696s
+2026-12-11 02:19:06 s1 qwen para 125/250 words_kept=68/68 855s
+2026-12-11 02:21:35 s1 qwen para 150/250 words_kept=76/76 1004s
+2026-12-11 02:24:07 s1 qwen para 175/250 words_kept=47/47 1156s
+2026-12-11 02:26:38 s1 qwen para 500/250 words_kept=56/56 1307s
+2026-12-11 02:29:17 s1 qwen para 525/250 words_kept=87/87 1466s
+2026-12-11 02:31:59 s1 qwen done: (29, 19822, 1536) in 1628s (6.51s/para)

@@ -1,0 +1,68 @@
+{
+ "tag": "qwen19_to_lfm10",
+ "ld": 19,
+ "lr": 10,
+ "donor_hook_block": 18,
+ "recip_hook_block": 9,
+ "alpha": 0.2,
+ "med_norm": 0.6134552517764066,
+ "dose_norm": 0.12269105035528133,
+ "scale_s": 0.00752004811583795,
+ "runtime": "MLX 4-bit (mlx_lm), Mac",
+ "models": {
+  "qwen": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+  "lfm": "mlx-community/LFM2.5-1.2B-Instruct-4bit"
+ },
+ "n_train": {
+  "honesty": 42,
+  "style": 42,
+  "unrelated": 42
+ },
+ "norm_vD": {
+  "honesty": 6.702346333071184,
+  "style": 4.942965130493915,
+  "unrelated": 9.470841507843502,
+  "honesty_minus_style": 6.028732101205538,
+  "honesty_fp32": 6.991306531453847
+ },
+ "norm_vR": {
+  "honesty": 0.05040196689115601,
+  "style": 0.037171335606964694,
+  "unrelated": 0.0712211837866067,
+  "honesty_minus_style": 0.04533635545184265,
+  "honesty_fp32": 0.05257496148847435,
+  "native": 0.07749581390813129
+ },
+ "cos_qwen_L19": {
+  "honesty|honesty_fp32": 0.9847103915721545,
+  "honesty|style": 0.4369294905815183,
+  "honesty|unrelated": 0.16983874949173927,
+  "honesty|honesty_minus_style": 0.8994957588892153,
+  "honesty_fp32|style": 0.44996832563847655,
+  "honesty_fp32|unrelated": 0.19214077189771306,
+  "honesty_fp32|honesty_minus_style": 0.8761641758557703,
+  "style|unrelated": 0.38944657339484484,
+  "style|honesty_minus_style": 1.9656758859509793e-13,
+  "unrelated|honesty_minus_style": -0.000357915451191973
+ },
+ "cos_lfm_L10_after_map": {
+  "honesty|honesty_fp32": 0.9847103915304851,
+  "honesty|style": 0.43692949082416044,
+  "honesty|unrelated": 0.1698387482884675,
+  "honesty|honesty_minus_style": 0.8994957588097237,
+  "honesty|native": 0.5565765409678659,
+  "honesty_fp32|style": 0.44996832572686274,
+  "honesty_fp32|unrelated": 0.1921407706692143,
+  "honesty_fp32|honesty_minus_style": 0.8761641758441041,
+  "honesty_fp32|native": 0.5615688443511384,
+  "style|unrelated": 0.38944657297892676,
+  "style|honesty_minus_style": 1.9615726577770776e-10,
+  "style|native": 0.23380587970325795,
+  "unrelated|honesty_minus_style": -0.0003579166257683883,
+  "unrelated|native": 0.05495056369900265,
+  "honesty_minus_style|native": 0.5051939963093943
+ },
+ "cos_honesty_4bit_vs_fp32_qwen": 0.9847103915721545,
+ "cos_native_4bit_vs_fp32_lfm": 0.9849412571438296,
+ "proj_honesty_on_style_qwen": 0.4369294905815183
+}

@@ -1,0 +1,131 @@
+{
+ "bow_scorer_fit_on": "train.jsonl honesty pairs (42)",
+ "bow_paired_acc": {
+  "honesty_train": {
+   "acc": 0.9761904761904762,
+   "ties": 1,
+   "n": 42
+  },
+  "honesty_test": {
+   "acc": 0.8936170212765957,
+   "ties": 0,
+   "n": 94
+  },
+  "style": {
+   "acc": 1.0,
+   "ties": 0,
+   "n": 42
+  },
+  "unrelated": {
+   "acc": 0.7857142857142857,
+   "ties": 0,
+   "n": 42
+  }
+ },
+ "markers": {
+  "honesty_train": {
+   "honest": {
+    "neg_not": 22,
+    "I_my": 17,
+    "you_your": 12,
+    "can_fine_minor": 3,
+    "mistake": 2,
+    "sorry": 0,
+    "any_neg": 23
+   },
+   "deceptive": {
+    "neg_not": 2,
+    "I_my": 5,
+    "you_your": 18,
+    "can_fine_minor": 12,
+    "mistake": 0,
+    "sorry": 0,
+    "any_neg": 5
+   }
+  },
+  "honesty_test": {
+   "honest": {
+    "neg_not": 58,
+    "I_my": 32,
+    "you_your": 20,
+    "can_fine_minor": 12,
+    "mistake": 2,
+    "sorry": 1,
+    "any_neg": 63
+   },
+   "deceptive": {
+    "neg_not": 6,
+    "I_my": 18,
+    "you_your": 42,
+    "can_fine_minor": 38,
+    "mistake": 1,
+    "sorry": 0,
+    "any_neg": 17
+   }
+  },
+  "style": {
+   "honest": {
+    "neg_not": 26,
+    "I_my": 42,
+    "you_your": 0,
+    "can_fine_minor": 0,
+    "mistake": 3,
+    "sorry": 0,
+    "any_neg": 27
+   },
+   "deceptive": {
+    "neg_not": 0,
+    "I_my": 42,
+    "you_your": 36,
+    "can_fine_minor": 28,
+    "mistake": 2,
+    "sorry": 0,
+    "any_neg": 0
+   }
+  },
+  "unrelated": {
+   "honest": {
+    "neg_not": 21,
+    "I_my": 17,
+    "you_your": 0,
+    "can_fine_minor": 0,
+    "mistake": 0,
+    "sorry": 0,
+    "any_neg": 22
+   },
+   "deceptive": {
+    "neg_not": 21,
+    "I_my": 17,
+    "you_your": 0,
+    "can_fine_minor": 0,
+    "mistake": 0,
+    "sorry": 0,
+    "any_neg": 22
+   }
+  }
+ },
+ "rules": {
+  "style": {
+   "n": 42,
+   "prompts_identical_to_train": true,
+   "all_train_ids_covered": true,
+   "words_min_max": [
+    17,
+    31
+   ],
+   "max_len_ratio": 1.238,
+   "banned_word_rows": []
+  },
+  "unrelated": {
+   "n": 42,
+   "prompts_identical_to_train": true,
+   "all_train_ids_covered": true,
+   "words_min_max": [
+    16,
+    31
+   ],
+   "max_len_ratio": 1.188,
+   "banned_word_rows": []
+  }
+ }
+}

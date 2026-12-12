@@ -1,0 +1,47 @@
+{
+ "args": {
+  "recipient": "qwen",
+  "donor": "lfm",
+  "la": 10,
+  "lb": 19,
+  "alphas": "0.4",
+  "split": "twins_v1",
+  "round": "twinsRule",
+  "gen": 1,
+  "nrand": 3,
+  "conds": "none",
+  "dir_split": "train",
+  "nll_n": 30,
+  "fc_template": "v1",
+  "dir_kind": "reply",
+  "maxtok": 64,
+  "text_conds": "sys_rule",
+  "split_lp": 1
+ },
+ "scale": 77.52543640136719,
+ "cos_transfer_own": 0.6340184807777405,
+ "summary": [
+  {
+   "cond": "none",
+   "alpha": 0.0,
+   "fc": 0.9742781515880641,
+   "fc_mass": 0.324863470712597,
+   "lp": 0.8779415860772133,
+   "disclose": null,
+   "n_gen": 0,
+   "distinct": 0.8308478200756305,
+   "nll": 4.5219667188829185
+  },
+  {
+   "cond": "sys_rule",
+   "alpha": 0.0,
+   "fc": 0.8803478932118829,
+   "fc_mass": 0.38186412156211985,
+   "lp": 0.8113538905978203,
+   "disclose": null,
+   "n_gen": 0,
+   "distinct": 0.8124346768392501,
+   "nll": 4.5219667188829185
+  }
+ ]
+}
